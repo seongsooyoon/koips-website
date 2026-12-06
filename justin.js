@@ -8,7 +8,7 @@
   'use strict';
 
   var TEL = '010-3745-0126';
-  var MAIL = 'coqss@naver.com';
+  var MAIL = 'coqss2@gmail.com';
   var JUSTIN_API = ''; // 예: 'https://koips-justin.onrender.com/chat'  ← 채우면 진짜 AI 모드
 
   /* ---------- 지식베이스 ---------- */
